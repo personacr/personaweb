@@ -160,16 +160,6 @@ fotos:
   pie_es: Bailarín con sombrero y bastón en luz azul
   pie_en: Dancer with hat and cane in blue light
   credito: ''
-- archivo: img/photo/movimiento/piel-de-hombre-movimiento-16-640.webp
-  formato: par
-  grupo_es: Escena · Piel de Hombre
-  grupo_en: Stage · Piel de Hombre
-  pie_es: 'Piel de Hombre: bailarín en el escenario oscuro bajo un haz de luz roja y otro verde'
-  pie_en: 'Piel de Hombre: dancer on a dark stage under a red and a green beam of light'
-  credito: Piel de Hombre · Allan Naranjo · 2026
-  w: 2000
-  h: 3000
-  color: '#271f26'
 - archivo: img/photo/movimiento/piel-de-hombre-movimiento-17-640.webp
   formato: par
   grupo_es: Escena · Piel de Hombre
@@ -180,6 +170,16 @@ fotos:
   w: 2398
   h: 3000
   color: '#121212'
+- archivo: img/photo/movimiento/piel-de-hombre-movimiento-16-640.webp
+  formato: par
+  grupo_es: Escena · Piel de Hombre
+  grupo_en: Stage · Piel de Hombre
+  pie_es: 'Piel de Hombre: collage de dos violinistas, el bailarín bajo un foco, dos manos alzadas y un hombre de traje en la luz'
+  pie_en: 'Piel de Hombre: collage of two violinists, the dancer under a spotlight, two raised hands and a man in a suit in the light'
+  credito: Piel de Hombre · Allan Naranjo · 2026
+  w: 2398
+  h: 3000
+  color: '#23262e'
 - archivo: img/photo/movimiento/piel-de-hombre-movimiento-18-640.webp
   formato: par
   grupo_es: Escena · Piel de Hombre
