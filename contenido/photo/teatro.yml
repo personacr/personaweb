@@ -6,8 +6,8 @@ slug: teatro
 slug_en: theatre
 titulo_es: Teatro
 titulo_en: Theatre
-intro_es: 'Sala de Espera (2026): camerino, afiche y función.'
-intro_en: 'Sala de Espera (2026): dressing room, poster and performance.'
+intro_es: 'Sala de Espera (2026): camerino, afiche y función. Casi Maine, de Maracuyá (2026): fotos para el afiche.'
+intro_en: 'Sala de Espera (2026): dressing room, poster and performance. Casi Maine, by Maracuyá (2026): poster photos.'
 portada: img/photo/teatro/sala-de-espera-teatro-2026-04-640.webp
 fotos:
 - archivo: img/photo/teatro/sala-de-espera-teatro-2026-01-640.webp
@@ -140,3 +140,37 @@ fotos:
   pie_es: El elenco en penumbra al final de Sala de Espera
   pie_en: The cast in half-light at the end of Sala de Espera
   credito: Sala de Espera · 2026
+- archivo: img/photo/teatro/casi-maine-teatro-14-640.webp
+  formato: par
+  grupo_es: Afiche · Casi Maine
+  grupo_en: Poster · Casi Maine
+  pie_es: Actor de Casi Maine con gorro y bufanda rojos, de pie bajo un haz de luz azul
+  pie_en: Casi Maine actor in a red beanie and scarf, standing under a blue beam of light
+  credito: Casi Maine · Maracuyá · 2026
+  w: 2059
+  h: 2576
+  color: '#191f28'
+- archivo: img/photo/teatro/casi-maine-teatro-15-640.webp
+  formato: par
+  grupo_es: Afiche · Casi Maine
+  grupo_en: Poster · Casi Maine
+  pie_es: Actor de Casi Maine con abrigo café mira hacia un haz de luz azul
+  pie_en: Casi Maine actor in a brown coat looking up into a blue beam of light
+  credito: Casi Maine · Maracuyá · 2026
+  w: 2059
+  h: 2576
+  color: '#161d22'
+- archivo: img/photo/teatro/casi-maine-teatro-16-640.webp
+  formato: par
+  grupo_es: Afiche · Casi Maine
+  grupo_en: Poster · Casi Maine
+  pie_es: Actriz de Casi Maine con trenzas y abrigo, abrazada por el frío bajo un haz de luz azul
+  pie_en: Casi Maine actress with braids and a coat, hugging herself against the cold under a blue beam of light
+  credito: Casi Maine · Maracuyá · 2026
+  w: 2059
+  h: 2576
+  color: '#0f1c25'
+grupos:
+- nombre: Afiche · Casi Maine
+  nota_es: Obra de Maracuyá. Diciembre 2026.
+  nota_en: A Maracuyá production. December 2026.
